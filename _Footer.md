@@ -1,1 +1,1 @@
-# © XNOM AB - Technology and innovation | we@xnom.se
+# XNOM AB - Technology and innovation | we@xnom.se
